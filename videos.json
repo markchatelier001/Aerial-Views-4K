@@ -65,35 +65,11 @@
   },
   {
     "location": "ISS",
-    "title": "Africa and the Middle East",
-    "url_1080p": "http://sylvan.apple.com/Aerials/2x/Videos/comp_A103_C002_0205DG_v12_SDR_FINAL_20180706_SDR_2K_HEVC.mov",
-    "url_1080p_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/comp_A103_C002_0205DG_v12_HDR_FINAL_20180706_HDR_2K_HEVC.mov",
-    "url_4k": "http://sylvan.apple.com/Aerials/2x/Videos/comp_A103_C002_0205DG_v12_SDR_FINAL_20180706_SDR_4K_HEVC.mov",
-    "url_4k_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/comp_A103_C002_0205DG_v12_HDR_FINAL_20180706_HDR_4K_HEVC.mov"
-  },
-  {
-    "location": "ISS",
-    "title": "Caribbean 1",
-    "url_1080p": "http://sylvan.apple.com/Aerials/2x/Videos/comp_A108_C001_v09_SDR_FINAL_22062018_SDR_2K_HEVC.mov",
-    "url_1080p_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/comp_A108_C001_v09_HDR_PS_FINAL_22062018_HDR_2K_HEVC.mov",
-    "url_4k": "http://sylvan.apple.com/Aerials/2x/Videos/comp_A108_C001_v09_SDR_FINAL_22062018_SDR_4K_HEVC.mov",
-    "url_4k_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/comp_A108_C001_v09_HDR_PS_FINAL_22062018_HDR_4K_HEVC.mov"
-  },
-  {
-    "location": "ISS",
     "title": "Korea and Japan (night)",
     "url_1080p": "http://sylvan.apple.com/Aerials/2x/Videos/comp_GMT026_363A_103NC_E1027_KOREA_JAPAN_NIGHT_v18_SDR_PS_20180907_SDR_2K_HEVC.mov",
     "url_1080p_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/comp_GMT026_363A_103NC_E1027_KOREA_JAPAN_NIGHT_v18_HDR_PS_20180907_HDR_2K_HEVC.mov",
     "url_4k": "http://sylvan.apple.com/Aerials/2x/Videos/comp_GMT026_363A_103NC_E1027_KOREA_JAPAN_NIGHT_v18_SDR_PS_20180907_SDR_4K_HEVC.mov",
     "url_4k_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/comp_GMT026_363A_103NC_E1027_KOREA_JAPAN_NIGHT_v18_HDR_PS_20180907_HDR_4K_HEVC.mov"
-  },
-  {
-    "location": "ISS",
-    "title": "Southern California to Baja",
-    "url_1080p": "http://sylvan.apple.com/Aerials/2x/Videos/comp_A114_C001_0305OT_v10_SDR_FINAL_22062018_SDR_2K_HEVC.mov",
-    "url_1080p_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/comp_A114_C001_0305OT_v10_HDR_FINAL_22062018_Bert_HDR_2K_HEVC.mov",
-    "url_4k": "http://sylvan.apple.com/Aerials/2x/Videos/comp_A114_C001_0305OT_v10_SDR_FINAL_22062018_SDR_4K_HEVC.mov",
-    "url_4k_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/comp_A114_C001_0305OT_v10_HDR_FINAL_22062018_Bert_HDR_4K_HEVC.mov"
   },
   {
     "location": "London",
@@ -177,27 +153,11 @@
   },
   {
     "location": "Undersea",
-    "title": "California Dolphins",
-    "url_1080p": "http://sylvan.apple.com/Aerials/2x/Videos/DL_B002_C011_SDR_20191122_SDR_2K_HEVC.mov",
-    "url_1080p_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/DL_B002_C011_HDR_20191122_HDR_2K_HEVC.mov",
-    "url_4k": "http://sylvan.apple.com/Aerials/2x/Videos/DL_B002_C011_SDR_20191122_SDR_4K_HEVC.mov",
-    "url_4k_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/DL_B002_C011_HDR_20191122_HDR_4K_HEVC.mov"
-  },
-  {
-    "location": "Undersea",
     "title": "California Kelp Forest",
     "url_1080p": "http://sylvan.apple.com/Aerials/2x/Videos/g201_CA_A016_C002_SDR_20191114_SDR_2K_HEVC.mov",
     "url_1080p_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/g201_CA_A016_C002_HDR_20191114_HDR_2K_HEVC.mov",
     "url_4k": "http://sylvan.apple.com/Aerials/2x/Videos/g201_CA_A016_C002_SDR_20191114_SDR_4K_HEVC.mov",
     "url_4k_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/g201_CA_A016_C002_HDR_20191114_HDR_4K_HEVC.mov"
-  },
-  {
-    "location": "Undersea",
-    "title": "Costa Rica Dolphins",
-    "url_1080p": "http://sylvan.apple.com/Aerials/2x/Videos/CR_A009_C007_SDR_20191113_SDR_2K_HEVC.mov",
-    "url_1080p_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/CR_A009_C007_HDR_20191113_HDR_2K_HEVC.mov",
-    "url_4k": "http://sylvan.apple.com/Aerials/2x/Videos/CR_A009_C007_SDR_20191113_SDR_4K_HEVC.mov",
-    "url_4k_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/CR_A009_C007_HDR_20191113_HDR_4K_HEVC.mov"
   },
   {
     "location": "Undersea",
@@ -225,27 +185,11 @@
   },
   {
     "location": "Undersea",
-    "title": "Kelp",
-    "url_1080p": "http://sylvan.apple.com/Aerials/2x/Videos/KP_A010_C002_SDR_20190717_SDR_2K_HEVC.mov",
-    "url_1080p_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/KP_A010_C002_HDR_20190717_HDR_2K_HEVC.mov",
-    "url_4k": "http://sylvan.apple.com/Aerials/2x/Videos/KP_A010_C002_SDR_20190717_SDR_4K_HEVC.mov",
-    "url_4k_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/KP_A010_C002_HDR_20190717_HDR_4K_HEVC.mov"
-  },
-  {
-    "location": "Undersea",
     "title": "Palau Coral",
     "url_1080p": "http://sylvan.apple.com/Aerials/2x/Videos/PA_A004_C003_SDR_20190719_SDR_2K_HEVC.mov",
     "url_1080p_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/PA_A004_C003_HDR_20190719_HDR_2K_HEVC.mov",
     "url_4k": "http://sylvan.apple.com/Aerials/2x/Videos/PA_A004_C003_SDR_20190719_SDR_4K_HEVC.mov",
     "url_4k_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/PA_A004_C003_HDR_20190719_HDR_4K_HEVC.mov"
-  },
-  {
-    "location": "Undersea",
-    "title": "Palau Jellies 1",
-    "url_1080p": "http://sylvan.apple.com/Aerials/2x/Videos/PA_A001_C007_SDR_20190717_SDR_2K_HEVC.mov",
-    "url_1080p_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/PA_A001_C007_HDR_20190719_HDR_2K_HEVC.mov",
-    "url_4k": "http://sylvan.apple.com/Aerials/2x/Videos/PA_A001_C007_SDR_20190717_SDR_4K_HEVC.mov",
-    "url_4k_hdr": "http://sylvan.apple.com/Aerials/2x/Videos/PA_A001_C007_HDR_20190719_HDR_4K_HEVC.mov"
   },
   {
     "location": "Undersea",
