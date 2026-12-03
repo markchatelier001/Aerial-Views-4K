@@ -1,0 +1,8 @@
+{
+  "name": "My 4K Aerial Wallpapers",
+  "description": "My personal collection of 30 Apple aerial videos",
+  "scenes": ["landscape"],
+  "manifestUrl": "https://raw.githubusercontent.com/markchatelier001/Overflight-Wallpapers-MC/main/entries.json",
+  "local": false,
+  "cacheable": true
+}
