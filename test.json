@@ -1,0 +1,10 @@
+[
+  {
+    "location": "Test",
+    "title": "Google Test Video",
+    "url_1080p": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "url_1080p_hdr": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "url_4k": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "url_4k_hdr": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  }
+]
